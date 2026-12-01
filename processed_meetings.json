@@ -558,5 +558,13 @@
     "date": "2026-11-30",
     "status": "uploaded",
     "uploaded_at": "2026-11-30T16:11:40.318062"
+  },
+  "2327_2026-12-01": {
+    "processed_at": "2026-12-01T16:15:49.447853",
+    "meeting_type": "FOCIL",
+    "meeting_num": "48",
+    "date": "2026-12-01",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-01T16:15:58.280461"
   }
 }
