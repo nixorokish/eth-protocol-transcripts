@@ -566,5 +566,13 @@
     "date": "2026-12-01",
     "status": "uploaded",
     "uploaded_at": "2026-12-01T16:15:58.280461"
+  },
+  "2316_2026-12-03": {
+    "processed_at": "2026-12-03T17:57:21.215466",
+    "meeting_type": "ACDE",
+    "meeting_num": "250",
+    "date": "2026-12-03",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-03T17:57:26.496131"
   }
 }
