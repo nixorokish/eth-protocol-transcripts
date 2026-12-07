@@ -574,5 +574,13 @@
     "date": "2026-12-03",
     "status": "uploaded",
     "uploaded_at": "2026-12-03T17:57:26.496131"
+  },
+  "2328_2026-12-07": {
+    "processed_at": "2026-12-07T16:11:29.002542",
+    "meeting_type": "ACDT",
+    "meeting_num": "106",
+    "date": "2026-12-07",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-07T16:11:35.272148"
   }
 }
