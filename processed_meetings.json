@@ -582,5 +582,13 @@
     "date": "2026-12-07",
     "status": "uploaded",
     "uploaded_at": "2026-12-07T16:11:35.272148"
+  },
+  "2322_2026-12-10": {
+    "processed_at": "2026-12-10T16:12:26.314153",
+    "meeting_type": "ACDC",
+    "meeting_num": "193",
+    "date": "2026-12-10",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-10T16:12:33.457034"
   }
 }
