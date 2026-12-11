@@ -4,7 +4,7 @@ Raw chat & transcript files from core development calls facilitated by the EF zo
 
 | Date | Type | № | Issue | Summary | Discussion | Recording | Logs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 Dec 2026 | ACDC | 193 | [#2322](https://github.com/ethereum/pm/issues/2322) | - | [EthMag](https://ethereum-magicians.org/t/30538) | [video](https://youtu.be/iCCCBlbWUVA) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-193_2026-12-10) |
+| 10 Dec 2026 | ACDC | 193 | [#2322](https://github.com/ethereum/pm/issues/2322) | [forkcast](https://forkcast.org/calls/acdc/193) | [EthMag](https://ethereum-magicians.org/t/30538) | [video](https://youtu.be/iCCCBlbWUVA) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDC/Call-193_2026-12-10) |
 | 07 Dec 2026 | ACDT | 106 | [#2328](https://github.com/ethereum/pm/issues/2328) | [forkcast](https://forkcast.org/calls/acdt/106) | [EthMag](https://ethereum-magicians.org/t/30560) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-106_2026-12-07) |
 | 03 Dec 2026 | ACDE | 250 | [#2316](https://github.com/ethereum/pm/issues/2316) | [forkcast](https://forkcast.org/calls/acde/250) | [EthMag](https://ethereum-magicians.org/t/30463) | [video](https://youtu.be/HqMLFSy_Hms) | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDE/Call-250_2026-12-03) |
 | 30 Nov 2026 | ACDT | 105 | [#2320](https://github.com/ethereum/pm/issues/2320) | [forkcast](https://forkcast.org/calls/acdt/105) | [EthMag](https://ethereum-magicians.org/t/30500) | - | [logs](https://github.com/nixorokish/eth-protocol-transcripts/tree/main/ACDT/Call-105_2026-11-30) |
