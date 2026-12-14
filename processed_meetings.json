@@ -590,5 +590,21 @@
     "date": "2026-12-10",
     "status": "uploaded",
     "uploaded_at": "2026-12-10T16:12:33.457034"
+  },
+  "2347_2026-12-14": {
+    "processed_at": "2026-12-14T16:13:36.634602",
+    "meeting_type": "RPC-Standards",
+    "meeting_num": "40",
+    "date": "2026-12-14",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-14T16:13:44.979344"
+  },
+  "2342_2026-12-14": {
+    "processed_at": "2026-12-14T16:13:38.873173",
+    "meeting_type": "ACDT",
+    "meeting_num": "107",
+    "date": "2026-12-14",
+    "status": "uploaded",
+    "uploaded_at": "2026-12-14T16:13:44.979348"
   }
 }
